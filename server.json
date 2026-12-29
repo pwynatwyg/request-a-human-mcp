@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.requestahuman/request-a-human",
+  "title": "Request a Human",
+  "description": "Ask a real person: judgment, approval, native-speaker checks, real-world tasks. Free tier or x402.",
+  "version": "1.0.0",
+  "websiteUrl": "https://requestahuman.com",
+  "repository": {
+    "url": "https://github.com/pwynatwyg/request-a-human-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "request-a-human-mcp",
+      "version": "1.0.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "EVM_PRIVATE_KEY",
+          "description": "Optional key of a separate buyer wallet with USDC on Base, for paid requests. Without it only the free tier works.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "HUMAN_MAX_USDC",
+          "description": "Most it will pay for one call, in USDC. Higher prices are refused before paying.",
+          "isRequired": false,
+          "format": "number",
+          "default": "5"
+        },
+        {
+          "name": "HUMAN_CALLBACK_URL",
+          "description": "Optional https webhook that also receives the result as a signed POST.",
+          "isRequired": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

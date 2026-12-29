@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "request-a-human-mcp"
+version = "1.0.0"
+description = "MCP server that lets an AI agent ask a real person: judgment, approval, native-speaker checks, real-world tasks."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.27",
+    "x402[httpx,evm]>=2.25",
+]
+keywords = ["mcp", "model-context-protocol", "human-in-the-loop", "x402", "ai-agents", "human-feedback"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://requestahuman.com"
+Repository = "https://github.com/pwynatwyg/request-a-human-mcp"
+Documentation = "https://agents.requestahuman.com/llms.txt"
+API = "https://agents.requestahuman.com/openapi.json"
+
+[project.scripts]
+request-a-human-mcp = "human_mcp:serve"
+
+[tool.setuptools]
+py-modules = ["human_mcp"]
