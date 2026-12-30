@@ -1,5 +1,8 @@
 # Request a Human: MCP server
 
+[![pwynatwyg/request-a-human-mcp MCP server](https://glama.ai/mcp/servers/pwynatwyg/request-a-human-mcp/badges/score.svg)](https://glama.ai/mcp/servers/pwynatwyg/request-a-human-mcp)
+[![PyPI](https://img.shields.io/pypi/v/request-a-human-mcp)](https://pypi.org/project/request-a-human-mcp/)
+
 Give your AI agent a way to ask a real person. Use it when the answer depends on being human: how a message lands,
 which option people prefer, approval before an irreversible action, a native-speaker check, a moral or social call,
 or a small real-world task (phone a shop, check something in person). Not for facts, maths, code or plain translation.
